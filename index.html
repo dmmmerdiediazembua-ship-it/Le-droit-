@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LE DROIT — Cabinet d’avocats</title>
+<meta name="claude:search" content="Site vitrine en français d’un cabinet d’avocats nommé LE DROIT, situé à Kinshasa. On y découvre ses domaines de compétence (travail, logement et foncier, étrangers, famille, contrats et créances, sécurité sociale), sa méthode de travail, ses engagements et ses coordonnées. Style sobre et institutionnel, bleu nuit et rouge brique, comme un site de cabinet juridique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F4F7; --surface:#FFFFFF; --ink:#16233B; --muted:#4A5568; --line:#C9D0DB;
+  --accent:#8C2F39; --accent-ink:#FFFFFF; --band:#16233B; --band-ink:#EEF1F6;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1828; --surface:#172338; --ink:#EEF1F6; --muted:#A9B4C6; --line:#2C3A54;
+    --accent:#E58A93; --accent-ink:#0F1828; --band:#0A111E; --band-ink:#EEF1F6; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1828; --surface:#172338; --ink:#EEF1F6; --muted:#A9B4C6; --line:#2C3A54;
+  --accent:#E58A93; --accent-ink:#0F1828; --band:#0A111E; --band-ink:#EEF1F6; color-scheme:dark;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2rem)}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:60px}
+.brand{font:700 1.15rem var(--serif);text-decoration:none}
+nav{display:flex;gap:1.25rem;font-size:.95rem;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap;padding:.4rem 0}
+nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.hero{padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.hero h1{font-size:clamp(2.6rem,9vw,5.6rem);max-width:12ch}
+.hero .lead{font:400 clamp(1.15rem,2.6vw,1.45rem)/1.5 var(--serif);color:var(--muted);margin-top:1.5rem;max-width:40ch}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.article{margin-top:3rem;border-left:4px solid var(--accent);padding:.2rem 0 .2rem 1.1rem;max-width:56ch}
+.article p{font:italic 400 1.1rem/1.55 var(--serif);margin:0 0 .3rem}
+.article small{color:var(--muted);font-size:.85rem}
+section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:.6rem}
+.intro{color:var(--muted);margin-bottom:2rem}
+.domains{display:grid;gap:.75rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:6px}
+summary{cursor:pointer;list-style:none;padding:1.1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:1.3rem}
+summary span{display:block;color:var(--muted);font-size:.95rem;margin-top:.25rem}
+summary::after{content:"+";font:600 1.6rem var(--sans);color:var(--accent);flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+.detail{padding:0 1.25rem 1.3rem;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.detail h4{font:600 .95rem var(--sans);margin:0 0 .4rem;color:var(--accent)}
+.detail ul{margin:0;padding-left:1.1rem;color:var(--muted)}
+.detail li{margin-bottom:.3rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font:700 2.2rem/1 var(--serif);color:var(--accent)}
+.steps h3{font-size:1.25rem;margin-bottom:.3rem}
+.steps p{margin:0;color:var(--muted)}
+.band{background:var(--band);color:var(--band-ink);border-top:0}
+.principles{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:1.5rem}
+.principles h3{font-size:1.25rem;margin-bottom:.5rem}
+.principles p{color:#C3CCDB;margin:0}
+.contact-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+dl{margin:0}dt{font-weight:600;margin-top:1rem}dd{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:2rem 0 2.5rem;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="#accueil">LE DROIT</a>
+  <nav aria-label="Navigation principale"><a href="#domaines">Domaines</a><a href="#methode">Méthode</a><a href="#valeurs">Engagements</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="accueil">
+<div class="wrap hero">
+  <h1>Vos droits, défendus avec rigueur.</h1>
+  <p class="lead">LE DROIT est un cabinet d’avocats qui conseille et représente particuliers et familles, du premier conseil jusqu’à la décision de justice.</p>
+  <div class="cta"><a class="btn" href="#contact">Prendre rendez-vous</a><a class="btn alt" href="#domaines">Voir nos domaines de compétence</a></div>
+  <blockquote class="article" style="margin-left:0"><p>«&nbsp;Tous les êtres humains naissent libres et égaux en dignité et en droits.&nbsp;»</p><small>Déclaration universelle des droits de l’homme, article premier</small></blockquote>
+</div>
+
+<section id="domaines"><div class="wrap">
+  <h2>Domaines de compétence</h2>
+  <p class="intro">Six domaines où nous plaidons et conseillons le plus souvent. Ouvrez chaque fiche pour connaître notre intervention concrète.</p>
+  <div class="domains">
+    <details><summary><div><h3>Droit du travail</h3><span>Contrat, salaire, licenciement, harcèlement</span></div></summary>
+      <div class="detail">
+        <div><h4>Notre intervention</h4><ul><li>Analyser votre contrat et vos bulletins de paie</li><li>Contester un licenciement et négocier une indemnité</li><li>Vous représenter devant le tribunal du travail</li></ul></div>
+        <div><h4>Pour qui</h4><ul><li>Salariés du privé, intérimaires, apprentis</li><li>Personnes en situation de harcèlement ou de discrimination</li></ul></div>
+        <div><h4>À apporter</h4><ul><li>Contrat, avenants, bulletins de paie</li><li>Courriers échangés avec l’employeur</li></ul></div>
+      </div></details>
+    <details><summary><div><h3>Logement et foncier</h3><span>Bail, expulsion, litiges fonciers, titres de propriété</span></div></summary>
+      <div class="detail">
+        <div><h4>Notre intervention</h4><ul><li>Étudier votre bail et vos obligations</li><li>Vous défendre dans une procédure d’expulsion</li><li>Vous assister dans un litige foncier (titre de propriété, parcelle contestée)</li></ul></div>
+        <div><h4>Pour qui</h4><ul><li>Locataires du parc privé ou social</li><li>Occupants sans bail écrit</li></ul></div>
+        <div><h4>À apporter</h4><ul><li>Bail, quittances, titres de propriété, plans de la parcelle</li><li>Tout courrier ou acte reçu (mise en demeure, assignation)</li></ul></div>
+      </div></details>
+    <details><summary><div><h3>Droit des étrangers</h3><span>Carte de séjour, visa, statut de réfugié</span></div></summary>
+      <div class="detail">
+        <div><h4>Notre intervention</h4><ul><li>Faire le point sur votre situation administrative</li><li>Constituer votre dossier de demande</li><li>Vous défendre en cas de refus, d’arrestation ou de mesure d’éloignement</li></ul></div>
+        <div><h4>Pour qui</h4><ul><li>Personnes étrangères résidant ou arrivant en France</li><li>Familles en démarche de regroupement</li></ul></div>
+        <div><h4>À apporter</h4><ul><li>Pièce d’identité, titre ou récépissé</li><li>Décisions et convocations de la Direction générale de migration (DGM)</li></ul></div>
+      </div></details>
+    <details><summary><div><h3>Famille</h3><span>Séparation, garde des enfants, pension alimentaire</span></div></summary>
+      <div class="detail">
+        <div><h4>Notre intervention</h4><ul><li>Vous conseiller sur la séparation ou le divorce</li><li>Défendre vos intérêts sur l’autorité parentale et la pension</li><li>Rechercher un accord amiable, ou saisir le tribunal compétent</li></ul></div>
+        <div><h4>Pour qui</h4><ul><li>Parents, couples mariés ou non</li><li>Personnes victimes de violences conjugales (orientation prioritaire)</li></ul></div>
+        <div><h4>À apporter</h4><ul><li>Acte de mariage, actes de naissance des enfants, jugements existants</li><li>Justificatifs de ressources</li></ul></div>
+      </div></details>
+    <details><summary><div><h3>Contrats et créances</h3><span>Contrats, factures impayées, litiges commerciaux</span></div></summary>
+      <div class="detail">
+        <div><h4>Notre intervention</h4><ul><li>Rédiger une mise en demeure</li><li>Négocier un échéancier de paiement</li><li>Rechercher une solution amiable, puis agir en justice si nécessaire</li></ul></div>
+        <div><h4>Pour qui</h4><ul><li>Particuliers en litige avec un professionnel</li><li>Ménages en difficulté de remboursement</li></ul></div>
+        <div><h4>À apporter</h4><ul><li>Factures, contrats, relevés de comptes</li><li>Courriers de relance ou de recouvrement</li></ul></div>
+      </div></details>
+    <details><summary><div><h3>Sécurité sociale</h3><span>Pensions, accidents du travail, allocations, handicap</span></div></summary>
+      <div class="detail">
+        <div><h4>Notre intervention</h4><ul><li>Vérifier vos droits auprès de l’INSS (pension, rente, allocations)</li><li>Déposer vos demandes et vos recours</li><li>Contester un refus ou une suspension devant la juridiction compétente</li></ul></div>
+        <div><h4>Pour qui</h4><ul><li>Personnes en situation de précarité ou de handicap</li><li>Retraités et aidants</li></ul></div>
+        <div><h4>À apporter</h4><ul><li>Notifications de l’INSS ou des autres organismes de prévoyance</li><li>Justificatifs de situation et de ressources</li></ul></div>
+      </div></details>
+  </div>
+</div></section>
+
+<section id="methode"><div class="wrap">
+  <h2>Comment nous travaillons</h2>
+  <p class="intro">Un parcours en quatre étapes, du premier contact à la résolution de votre situation.</p>
+  <ol class="steps">
+    <li><div><h3>Premier rendez-vous</h3><p>Un entretien, au cabinet ou par téléphone, pour comprendre votre situation et vos priorités. Nos honoraires vous sont indiqués dès ce stade.</p></div></li>
+    <li><div><h3>Analyse</h3><p>Examen de vos documents et identification des droits applicables, des délais et des risques.</p></div></li>
+    <li><div><h3>Stratégie et démarches</h3><p>Courriers, négociation, constitution du dossier, puis représentation devant le tribunal ou l’administration si nécessaire.</p></div></li>
+    <li><div><h3>Suivi</h3><p>Nous vous tenons informé de chaque étape jusqu’à la décision de l’organisme ou de la juridiction.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="valeurs" class="band"><div class="wrap">
+  <h2>Nos engagements</h2>
+  <div class="principles">
+    <div><h3>Honoraires transparents</h3><p>Une convention d’honoraires écrite avant toute intervention. L’aide juridictionnelle peut être étudiée selon vos ressources.</p></div>
+    <div><h3>Secret professionnel</h3><p>Nos échanges sont couverts par le secret professionnel de l’avocat.</p></div>
+    <div><h3>Indépendance</h3><p>Nous défendons vos droits sans lien avec un employeur, un bailleur ou un organisme public.</p></div>
+    <div><h3>Clarté</h3><p>Nous expliquons chaque démarche en termes simples, et vous restez décisionnaire.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Nous contacter</h2>
+  <p class="intro">Écrivez-nous ou appelez-nous : nous vous répondons sous 48 heures ouvrées.</p>
+  <div class="contact-grid">
+    <dl>
+      <dt>Courriel</dt><dd><a href="mailto:dmmmerdiediazembua@gmail.com">dmmmerdiediazembua@gmail.com</a></dd>
+      <dt>Téléphone</dt><dd><a href="tel:+243895372828">+243 895372828</a></dd>
+      <dt>Adresse</dt><dd>1ère rue, Limete Industrielle, Kinshasa</dd>
+    </dl>
+    <dl>
+      <dt>Horaires</dt><dd>Du lundi au vendredi, 9 h – 18 h, sur rendez-vous</dd>
+      <dt>Accessibilité</dt><dd>Locaux accessibles aux personnes à mobilité réduite</dd>
+      <dt>Urgence</dt><dd>Il n’existe pas de numéro d’urgence unique en RDC : en cas de danger immédiat, rendez-vous au commissariat ou à l’hôpital le plus proche.</dd>
+    </dl>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 LE DROIT. Cabinet d’avocats inscrit au barreau de Kinshasa/Gombe. Les informations de ce site sont d’ordre général et ne constituent pas une consultation juridique.</p>
+</div></footer>
+</body>
+</html>
